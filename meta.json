@@ -1,0 +1,16 @@
+[
+  {
+    "arma": "MCW",
+    "categoria": "Fusil de Asalto",
+    "tier": "META",
+    "uso": "Largas distancias",
+    "imagen": "img/mcw.png",
+    "accesorios": [
+      { "slot": "Bocacha", "nombre": "Supresor Shadowstrike S" },
+      { "slot": "Cañón", "nombre": "Cañón pesado 16.5\" MCW Cyclone" },
+      { "slot": "Mira", "nombre": "JAK Glassless Optic" },
+      { "slot": "Culata", "nombre": "Culata pesada RB Regal" },
+      { "slot": "Cargador", "nombre": "Tambor de 60 balas" }
+    ]
+  }
+]
